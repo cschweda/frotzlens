@@ -1,3 +1,7 @@
 packages:
   - packages/*
   - apps/*
+
+# GHSA-p4f5-76q4-ffq7 / CVE-2026-140097: keep Vite off the dev-server RCE releases.
+overrides:
+  "vite@<8.3.8": ^8.4.4
